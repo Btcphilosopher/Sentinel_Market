@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel Market",
+  "description": "Enterprise-grade encrypted procurement marketplace. Source securely with PGP identity, end-to-end messaging, and verified supplier discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

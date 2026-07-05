@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Shield -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,20 C38,20 34,26 34,26 C34,26 34,58 54,78 C74,58 74,26 74,26 C74,26 70,20 54,20 Z" />
+    <!-- Inner Shield (creating a sleek double-lined security visual) -->
+    <path
+        android:fillColor="#090D1A"
+        android:pathData="M54,26 C42,26 39,30 39,30 C39,30 39,54 54,71 C69,54 69,30 69,30 C69,30 66,26 54,26 Z" />
+    <!-- Keyhole/lock inside -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M54,36 C50.68,36 48,38.68 48,42 C48,44.76 49.87,47.07 52.4,47.78 L51,60 C51,61.1 51.9,62 53,62 L55,62 C56.1,62 57,61.1 57,60 L55.6,47.78 C58.13,47.07 60,44.76 60,42 C60,38.68 57.32,36 54,36 Z" />
+</vector>
